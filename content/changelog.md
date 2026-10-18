@@ -3,6 +3,10 @@ title: "Changelog"
 draft: false
 ---
 
+### v26.42.0
+- Added support for UAFX Anti 1992. Enjoy full parameter control and the same powerful editing experience.
+- Fixed an issue where Bluetooth messages were occasionally dropped on iOS 27.
+
 ### v26.36.1
 - iOS27 compatibility fixes
 
