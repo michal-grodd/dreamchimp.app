@@ -3,6 +3,12 @@ title: "Changelog"
 draft: false
 ---
 
+### v26.47.0
+- Added support for Knuckles '92, with full parameter control and the same stereo editing experience.
+- Made preset refreshing more convenient with pull-to-refresh.
+- Added the ability to rename presets.
+- The screen now stays on while you're using the app. This behavior can be disabled in Settings → Apps → Dream Chimp → Keep Screen On.
+
 ### v26.42.0
 - Added support for UAFX Anti 1992. Enjoy full parameter control and the same powerful editing experience.
 - Fixed an issue where Bluetooth messages were occasionally dropped on iOS 27.
