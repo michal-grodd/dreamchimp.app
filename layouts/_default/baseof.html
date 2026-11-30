@@ -26,7 +26,8 @@
         <div>
           &copy; {{ now.Year }} Michal Kalinowski. All rights reserved. &bull;
           <a href="{{ with .Site.GetPage "impressum.md" }}{{ .RelPermalink }}{{ end }}" style="color: inherit; text-decoration: none; border-bottom: 1px solid #eee;">Impressum</a> &bull;
-          <a href="{{ with .Site.GetPage "privacy_policy.md" }}{{ .RelPermalink }}{{ end }}" style="color: inherit; text-decoration: none; border-bottom: 1px solid #eee;">Privacy Policy</a>
+          <a href="{{ with .Site.GetPage "privacy_policy.md" }}{{ .RelPermalink }}{{ end }}" style="color: inherit; text-decoration: none; border-bottom: 1px solid #eee;">Privacy Policy</a> &bull;
+          <a href="{{ with .Site.GetPage "terms.md" }}{{ .RelPermalink }}{{ end }}" style="color: inherit; text-decoration: none; border-bottom: 1px solid #eee;">Terms of Use</a>
         </div>
       </footer>
     </div>
