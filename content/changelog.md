@@ -3,6 +3,20 @@ title: "Changelog"
 draft: false
 ---
 
+### v26.49.0
+- Added support for Enigmatic '82
+  - Access all amp parameters as well as amp mods in one streamlined editor
+  - **26 new cabs on top of the 9 stock ones**
+  - Improved cab picker: filter cabs by size, long press to keep the picker open and quickly audition cabs
+  - Mix and match any mic combination for all 35 cabs on board
+
+- Support the app
+  - Adds an optional lifetime (one-time, non-consumable) in-app purchase to support development
+
+- Bug fixes
+  - Fixed the feedback form not opening correctly in Ruby and Woodrow
+  - Fixed a crash that affected ~1% of users when too many requests were sent to the pedal at once
+
 ### v26.47.0
 - Added support for Knuckles '92, with full parameter control and the same stereo editing experience.
 - Made preset refreshing more convenient with pull-to-refresh.
